@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark wood tone shared by the launcher icon and launch screen. -->
+    <color name="ic_launcher_background">#160C06</color>
+    <!-- Launch screen: the app's slate background (AppTheme.backgroundDark). -->
+    <color name="splash_background">#111317</color>
+</resources>
