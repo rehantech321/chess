@@ -47,6 +47,8 @@ app.*.map.json
 # Native (CMake) build output of the vendored Stockfish package
 .cxx/
 **/android/.cxx/
+# Stockfish NNUE network: downloaded by packages/stockfish/android/CMakeLists.txt
+*.nnue
 
 # Release signing secrets — never commit these
 *.jks
